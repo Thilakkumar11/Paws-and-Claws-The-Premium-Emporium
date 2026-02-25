@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register</title>
+  <style>
+    body {
+    text-align: center;
+    background-color: rgb(62, 151, 224);
+  } 
+  h1 {
+    color: #319ad6;
+  }
+  
+  form {
+    display: inline-block;
+    text-align: left;
+    padding: 20px;
+    border: 1px solid #0e0d0d;
+  }
+  
+  label {
+    display: block;
+    margin-bottom: 10px;
+  }
+   
+  input[type="text"],
+  input[type="password"] {
+    width: 200px;
+    padding: 5px;
+    margin-bottom: 10px;
+  }
+  
+  input[type="submit"] {
+    padding: 10px 20px;
+    background-color: #af143b;
+    color: #e4dede;
+    border: none;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+  <h1>Register</h1>
+  <form action="/register" method="POST">
+    <label for="username">Username:</label>
+    <input type="text" id="username" name="username" required><br>
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required><br>
+    <input type="submit" value="Register">
+    <li><a href="C:\Users\ELCOT\Documents\login.html">login</a></li>
+  </form>
+</body>
+</html>
